@@ -5,7 +5,7 @@ $$\frac{d}{dx} (\sin x \cdot \ln x)$$
 Apply the [[Derivative product rule]]:
 
 $$
-\left( \frac{d\sin x}{dx} \right) \ln x + \sin x \, \left( \frac{d\ln x}{dx} \right)
+\left( \frac{d\sin x}{dx} \right) \ln x + \sin x \left( \frac{d\ln x}{dx} \right)
 $$
 
 Make use of [[Derivatives of elementary functions]]:
