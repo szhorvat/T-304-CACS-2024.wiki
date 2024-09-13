@@ -1,4 +1,5 @@
 Rules for computing derivatives:
 
- - [[Product rule]]
+ - [[Derivative product rule]]
+ - [[Derivatives of elementary functions]]
  - ...
