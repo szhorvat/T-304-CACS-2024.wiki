@@ -1,7 +1,7 @@
 # Optional Assignments
 
 
-## Optinal 1
+## Optional 1
 
 ### Problem
 Compute  $`\sin 75^{\circ}`$. Write the result in exact form, **not** as decimals.
