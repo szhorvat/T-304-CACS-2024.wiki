@@ -7,7 +7,7 @@
 Compute  $`\sin 75^{\circ}`$. Write the result in exact form, **not** as decimals.
 
 ### Problem idea 
-The idea of this problem is to use the angle sum formula on known angles to get the value of the new angle.
+The idea of this problem is to use the [angle sum formula](https://github.com/szhorvat/T-304-CACS-2024/wiki/Common-Formulas#angle-sum-formulas) on known angles to get the value of the new angle.
 
 
 <details>
