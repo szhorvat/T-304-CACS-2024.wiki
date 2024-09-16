@@ -1,9 +1,9 @@
 ### Angle sum formulas
 ```math
-\sin(x+y) = \sin x \cos y + \cos x \sin y
+\sin(\alpha + \beta) = \sin \alpha \cos \beta + \cos \alpha \sin \beta
 ```
 ```math
-\cos(x+y) = \cos x \cos y - \sin x \sin y    
+\cos(\alpha + \beta) = \cos \alpha \cos \beta - \sin \alpha \sin \beta    
 ```
 
 
