@@ -2,6 +2,7 @@
 ## Rules for computing derivatives
 
  - [[Derivative product rule]]
+ - [[Derivative of a constant]]
  - [[Derivatives of elementary functions]]
  - ...
 
